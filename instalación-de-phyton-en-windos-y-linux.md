@@ -12,12 +12,12 @@
 1. Es muy posible que ya tengas Python instalado. Para verificar que ya lo tienes instalado (y qué versión es), abre una consola y tipea el siguiente comando:-->$ python3 --version
 Python 3.4.2
 2. Si no tienes Python instalado o si quieres una versión diferente, puedes instalarlo como sigue:
-  Ubuntu
+ . Ubuntu
     Tipea este comando en tu consola:
     sudo apt-get install python3.4
-  Fedora
+  .Fedora
     Usa este comando en tu consola:
     sudo yum install python3.4
-  openSUSE
+  .openSUSE
     Usa este comando en tu consola:
     sudo zypper install python3
