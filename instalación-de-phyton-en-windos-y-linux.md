@@ -8,3 +8,16 @@
 7.  Al terminar de elegir la ruta para la instalacion de python y al estar de acuerdo con las rutas establecidas damos clic en “Install” para terminar con el proceso.
 8.  Al dar clic en “Install” empezará la instalación de python. El proceso tardara de 5 a 10 minutos dependiendo de su procesador y velocidad de internet.
 9.  Al finalizar el proceso de instalación nos aparecerá un cuadro de dialogo final, damos clic en “Finish”
+# Instalación de python en linux
+1. Es muy posible que ya tengas Python instalado. Para verificar que ya lo tienes instalado (y qué versión es), abre una consola y tipea el siguiente comando:-->$ python3 --version
+Python 3.4.2
+2. Si no tienes Python instalado o si quieres una versión diferente, puedes instalarlo como sigue:
+  Ubuntu
+    Tipea este comando en tu consola:
+    sudo apt-get install python3.4
+  Fedora
+    Usa este comando en tu consola:
+    sudo yum install python3.4
+  openSUSE
+    Usa este comando en tu consola:
+    sudo zypper install python3
