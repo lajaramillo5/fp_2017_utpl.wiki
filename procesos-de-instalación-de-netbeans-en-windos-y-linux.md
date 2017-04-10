@@ -1,4 +1,4 @@
-# Instalación de java en windos
+# Instalación de netbeans en windos
 1.	Primero entramos al navegador e ingresamos a la página www.oracle.com , nos dirigimos a la pestaña Downloads y damos clic en Java SE.
 2.	Damos clic en “NetBeans with JDK 8” para poder iniciar con la descarga.
 3.	Aceptamos los términos y condiciones de Oracle para poder continuar con la descarga.(para la descarga debemos ver qué tipo de procesador tiene nuestro ordenador (86x para 32bits y 64x para 64bits).
