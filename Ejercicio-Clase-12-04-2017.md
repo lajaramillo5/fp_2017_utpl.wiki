@@ -1,6 +1,6 @@
 # miniespecificacion de ingreso de dos calificaciones y encontrar promedio
 ## Inicio
- ###  entero promedio=0
+ ###  entero promedio
 ### entero nota1
 ### entero nota2
 ### <<"ingresar nota uno"
