@@ -115,3 +115,8 @@ System.out.print("Ingrese un binario: ");
 numero = entrada.nextInt(2); 
  
 System.out.println("el número binario ingresado, en decimal es: "+numero);
+
+### Bibliografia
+* http://www.programacion-java.carimobits.com/Documentos%20en%20PDF/La_clase_estandar_Scanner_de_Java%20v%202Web.pdf
+* http://puntocomnoesunlenguaje.blogspot.com/2012/08/java-scanner.html
+* http://empezandoconjava.blogspot.com/2012/01/clase-scanner-en-java.html
